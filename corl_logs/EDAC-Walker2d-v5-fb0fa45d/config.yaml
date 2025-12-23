@@ -1,0 +1,33 @@
+actor_learning_rate: 0.0003
+alpha_learning_rate: 0.0003
+batch_size: 256
+buffer_size: 10000000
+checkpoints_path: corl_logs/EDAC-Walker2d-v5-fb0fa45d
+critic_learning_rate: 0.0003
+dataset_id: mujoco/walker2d/simple-v0
+deterministic_torch: false
+device: cpu
+diffusion:
+  num_steps: 128
+  path: ./synther/diffusion/results/5m_samples.npz
+  sample_limit: -1
+env_name: Walker2d-v5
+eta: 1.0
+eval_episodes: 10
+eval_every: 5
+eval_seed: 42
+gamma: 0.99
+group: EDAC-Minari
+hidden_dim: 256
+log_every: 1000
+max_action: 1.0
+name: EDAC-Walker2d-v5-fb0fa45d
+normalize: true
+normalize_reward: false
+num_critics: 10
+num_epochs: 3000
+num_updates_on_epoch: 1000
+project: CORL
+save_checkpoints: false
+seed: 0
+tau: 0.005

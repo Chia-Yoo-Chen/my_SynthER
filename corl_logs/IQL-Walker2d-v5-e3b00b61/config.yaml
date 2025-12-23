@@ -1,0 +1,29 @@
+batch_size: 256
+beta: 3.0
+buffer_size: 10000000
+checkpoints_path: corl_logs/IQL-Walker2d-v5-e3b00b61
+dataset_id: mujoco/walker2d/simple-v0
+device: cuda
+diffusion:
+  num_steps: 128
+  path: ./synther/diffusion/results/5m_samples.npz
+  sample_limit: -1
+discount: 0.99
+env: Walker2d-v5
+eval_freq: 5000
+group: IQL-Minari
+iql_deterministic: false
+iql_tau: 0.7
+load_model: ''
+log_every: 1000
+max_timesteps: 1000000
+n_episodes: 10
+name: IQL-Walker2d-v5-e3b00b61
+network_depth: 2
+network_width: 256
+normalize: true
+normalize_reward: false
+project: CORL
+save_checkpoints: false
+seed: 42
+tau: 0.005
